@@ -34,8 +34,9 @@ export function ProductImage({
       {src ? (
         <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-300 group-hover:scale-105" />
       ) : (
-        <div className="absolute inset-0 grid place-items-center">
-          <Icon aria-hidden strokeWidth={1.25} className="size-1/3 text-white/90 drop-shadow-[0_2px_6px_rgb(15_27_45/0.35)]" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 pb-4">
+          <Icon aria-hidden strokeWidth={1.25} className="size-2/5 text-white/90 drop-shadow-[0_2px_6px_rgb(15_27_45/0.35)]" />
+          <span className="hidden rounded-full bg-white/80 px-3 py-1 text-xs font-medium text-slate-600 sm:block">Photo coming soon</span>
         </div>
       )}
     </div>
