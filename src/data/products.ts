@@ -70,7 +70,7 @@ export const products: Product[] = [
   { slug: "test-tubes", name: "Test Tubes", category: "analytical-glassware", image: null },
   { slug: "tlc-chambers", name: "TLC Chambers", category: "analytical-glassware", image: null },
   { slug: "round-bottom-flasks", name: "Round Bottom Flasks", category: "analytical-glassware", image: null },
-  { slug: "micro-pipettes", name: "Micro Pipettes", category: "analytical-glassware", image: null },
+  { slug: "micro-pipettes", name: "Micro Pipettes", category: "analytical-glassware", image: "/products/micro-pipettes.webp" },
   { slug: "desiccators", name: "Desiccators", category: "analytical-glassware", image: null },
   { slug: "glass-funnels", name: "Glass Funnels", category: "analytical-glassware", image: "/products/glass-funnels.webp" },
   { slug: "hplc-columns", name: "HPLC Columns", category: "columns-and-consumables", image: null },
