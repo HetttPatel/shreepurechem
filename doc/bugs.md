@@ -13,7 +13,7 @@ Reviewed 2026-12-19. Method: production build, typecheck, lint, code reading, vi
 | 7 | Medium | End-to-end tests needed a database and Payload | Replaced with 7 static-site tests | **Fixed** |
 | 8 | Low | No-photo category tiles were full-bleed while photo tiles were framed | Icon tile is framed too | **Fixed** |
 | 9 | Low | Dead code: `EmptyCatalogue`, empty `specs`, unused CSS classes, a script pointing at a missing file | Removed | **Fixed** |
-| 10 | Low | On phones the chromatogram scrolls sideways with no hint | Add an edge fade or short hint | Open |
+| 10 | Low | On phones the chromatogram scrolled sideways with no hint | Right-edge fade plus a "swipe sideways" caption | **Fixed** |
 | 11 | Low | Config allowed `/api/media/**` images | Removed. Images are served as-is (`unoptimized`) | **Fixed** |
 | 12 | Risk | No git history, so deletes were permanent | Initial commit 9512ea8 made before cleanup | **Fixed** |
 | 13 | Risk | Production enquiries return a friendly 503 until `RESEND_API_KEY`, `ENQUIRY_FROM` and `ENQUIRY_TO` are set | Set the three variables on the host. Verified: unconfigured production answers 503 with the phone number | Open, needs your settings |

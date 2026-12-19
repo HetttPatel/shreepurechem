@@ -11,3 +11,6 @@ test-results/
 # local tooling
 .claude/
 .neon
+
+.vercel
+.env*

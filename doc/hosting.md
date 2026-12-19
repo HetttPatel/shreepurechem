@@ -34,3 +34,20 @@ Planned: Resend. **Not verified:** the free-tier limits, and whether sending wor
 - Install the Vercel CLI (`npm i -g vercel`) and log in. It is not installed now, and the Vercel connector in this session needs authorising.
 - Set `RESEND_API_KEY` and the recipient address as environment variables. Never commit them.
 - Decide the plan question above. Production deploys happen only after your approval.
+
+## Setup record (2026-12-19)
+
+**Vercel** (account `ddump6244-4375`, team `dump12`, Hobby plan)
+- CLI 69.5.1 installed globally and signed in. Project `shreepurechem` created and linked (`.vercel/`, git-ignored).
+- The first `vercel deploy` of a new project went out as a **production** deployment: https://shreepurechem.vercel.app (public). Later `vercel deploy` runs create previews. `vercel remove` takes it down.
+- GitHub auto-deploy is **not** connected yet: Vercel needs a "Login Connection" to the GitHub account (Vercel account settings, in a browser). Until then, deploy from the CLI.
+- Guidance: the Vercel plugin is active in this environment. The Vercel MCP server entry exists but needs OAuth approval from you (`/mcp`).
+
+**Neon** (project `shreepurechem`, `aged-haze-60158420`, org `org-sweet-frog-87546513`, branch `production`)
+- CLI 9.22.2 installed globally and signed in (OAuth).
+- Project linked in `.neon` (git-ignored). Credentials pulled into `.env.local` (git-ignored). The existing `.env` was left unchanged.
+- No `neon.ts` and no `@neon/*` packages added, because the site does not use a database. Add them only when it does.
+- Neon MCP server installed globally for Claude Code. It uses an API key that reaches everything the account can. Revoke with `neon api-keys revoke 3660357`, or reinstall with `neon mcp --oauth --agent claude-code -y`.
+- Neon skills `neon` and `neon-postgres` installed at user level.
+
+**GitHub**: https://github.com/HetttPatel/shreepurechem (`main` pushed).
