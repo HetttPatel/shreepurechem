@@ -7,7 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { TopBar } from "@/components/layout/TopBar";
 import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
 import { company } from "@/config/company";
-import { siteUrl } from "@/lib/site";
+import { siteUrl } from "@/config/site";
 
 import "./globals.css";
 

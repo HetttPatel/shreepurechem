@@ -17,4 +17,4 @@ Start here. Everything about the project lives in this one folder.
 | [product-inventory.md](product-inventory.md) | All 73 products traced to catalogue pages |
 | `ANALYTICAL LAB CONSUMABLES CATALOGUE.pdf`, `logo.jpeg` | Client source material |
 
-Status (2026-12-19): visual preview built and shown. Cleanup, enquiry email and deploy are waiting for approval.
+Status (2026-12-19): static site built, restructured into layers, tested (7 end-to-end tests pass). Waiting for: Vercel deploy approval and the enquiry email settings.

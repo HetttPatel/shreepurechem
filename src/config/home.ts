@@ -1,4 +1,4 @@
-// Static homepage content taken from the catalogue (editing these texts in the admin is deferred).
+// Static homepage content taken from the catalogue.
 
 export const trustPoints = [
   { icon: 'tube', text: 'Type 1 glass HPLC & GC vials' },

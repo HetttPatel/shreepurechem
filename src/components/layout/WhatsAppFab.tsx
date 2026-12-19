@@ -1,4 +1,4 @@
-import { whatsappLink } from "@/lib/site";
+import { whatsappLink } from "@/config/site";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 
 export function WhatsAppFab() {

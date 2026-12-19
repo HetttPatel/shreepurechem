@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { CategoryVM } from "@/lib/catalog";
+import type { CatalogCategory } from "@/services/catalog";
 import { ProductImage, iconFor } from "./ProductImage";
 
 /** Compact horizontal card on phones; image-on-top card from 768px (3×3 grid, approved design). */
-export function CategoryCard({ category }: { category: CategoryVM }) {
+export function CategoryCard({ category }: { category: CatalogCategory }) {
   const count = category.productCount;
   return (
     <Link
@@ -12,7 +12,7 @@ export function CategoryCard({ category }: { category: CategoryVM }) {
       className="group flex h-full overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-card-hover md:flex-col"
       data-testid="category-card"
     >
-      <ProductImage image={category.image} fallbackIcon={iconFor(category.name)} contain className="w-28 shrink-0 self-stretch md:aspect-[3/2] md:w-auto" sizes="(min-width: 768px) 33vw, 112px" />
+      <ProductImage src={category.image} alt={category.name} fallbackIcon={iconFor(category.name)} contain className="w-28 shrink-0 self-stretch md:aspect-[3/2] md:w-auto" sizes="(min-width: 768px) 33vw, 112px" />
       <div className="flex min-w-0 flex-1 flex-col p-4 md:p-5">
         <h3 className="font-semibold text-ink group-hover:text-brand-700 md:text-lg">{category.name}</h3>
         {category.summary && (

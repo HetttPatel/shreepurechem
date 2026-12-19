@@ -1,42 +1,22 @@
-import config from '@payload-config'
-import { getPayload } from 'payload'
+import { primaryPhone } from '@/config/company'
+import { submitEnquiry } from '@/services/enquiry'
 
-import { validateEnquiry } from '@/lib/enquiry-validation'
-
-/** Website enquiry submission — the only way enquiries are created. */
+/** Website enquiry submission: parses the request and maps the service result to HTTP. */
 export async function POST(request: Request) {
-  const body = (await request.json().catch(() => null)) as Record<string, unknown> | null
+  const body: unknown = await request.json().catch(() => null)
   if (!body || typeof body !== 'object') return Response.json({ message: 'Invalid request.' }, { status: 400 })
 
-  // Honeypot: a hidden field people never fill in, but spam bots do.
-  if (typeof body.website === 'string' && body.website.trim() !== '') {
-    return Response.json({ message: 'Your enquiry could not be sent.' }, { status: 400 })
-  }
+  const result = await submitEnquiry(body)
+  if (result.ok) return Response.json({ ok: true }, { status: 201 })
 
-  const result = validateEnquiry(body)
-  if (!result.ok) {
-    return Response.json({ message: 'Please correct the highlighted fields.', errors: result.errors }, { status: 400 })
+  switch (result.reason) {
+    case 'invalid':
+      return Response.json({ message: 'Please correct the highlighted fields.', errors: result.errors }, { status: 400 })
+    case 'spam':
+      return Response.json({ message: 'Your enquiry could not be sent.' }, { status: 400 })
+    case 'unavailable':
+      return Response.json({ message: `Enquiries are not available right now. Please call ${primaryPhone.display} or message us on WhatsApp.` }, { status: 503 })
+    default:
+      return Response.json({ message: `We could not send your enquiry. Please try again or call ${primaryPhone.display}.` }, { status: 500 })
   }
-
-  const { data } = result
-  const payload = await getPayload({ config })
-  try {
-    await payload.create({
-      collection: 'enquiries',
-      overrideAccess: true,
-      data: {
-        name: data.name,
-        company: data.company || undefined,
-        email: data.email,
-        phone: data.phone,
-        city: data.city || undefined,
-        message: data.message,
-      },
-    })
-  } catch (error) {
-    payload.logger.error({ err: error, msg: 'Failed to save website enquiry' })
-    return Response.json({ message: 'We could not save your enquiry. Please try again or call us.' }, { status: 500 })
-  }
-
-  return Response.json({ ok: true }, { status: 201 })
 }

@@ -5,23 +5,21 @@ import { ArrowRight, BadgeCheck, Check, Layers, Phone, ShieldCheck, Target, Test
 import { Chromatogram } from "@/components/home/Chromatogram";
 import { CategoryCard } from "@/components/products/CategoryCard";
 import { ProductImage } from "@/components/products/ProductImage";
-import { EmptyCatalogue } from "@/components/products/EmptyCatalogue";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company, primaryPhone } from "@/config/company";
 import { featuredSafetyCan, howToOrder, trustPoints, whoWeAre } from "@/config/home";
-import { getCatalog } from "@/lib/catalog";
-import { whatsappLink } from "@/lib/site";
+import { catalog } from "@/services/catalog";
+import { whatsappLink } from "@/config/site";
 
 
 const TRUST_ICONS = { tube: TestTube, target: Target, badge: BadgeCheck, layers: Layers } as const;
 
-export default async function HomePage() {
-  const { categories, products } = await getCatalog();
-  const SHOWCASE = ["blue-screw-cap-red-ptfe-red-silicone-septa-bonded-pre-slit", "nylon-syringe-filter-25-mm-0-45-um", "hplc-amber-glass-screw-type-vials-with-patch", "peek-tubing-i-d-0-5-mm-o-d-1-16", "agilent-type-suction-filters", "conical-flasks"];
-  const showcase = SHOWCASE.flatMap((id) => products.find((p) => p.id === id) ?? []);
+export default function HomePage() {
+  const categories = catalog.categories();
+  const showcase = catalog.pick(["blue-screw-cap-red-ptfe-red-silicone-septa-bonded-pre-slit", "nylon-syringe-filter-25-mm-0-45-um", "hplc-amber-glass-screw-type-vials-with-patch", "peek-tubing-i-d-0-5-mm-o-d-1-16", "agilent-type-suction-filters", "conical-flasks"]);
 
   return (
     <>
@@ -79,19 +77,13 @@ export default async function HomePage() {
               View all products <ArrowRight aria-hidden className="size-4" />
             </Link>
           </div>
-          {categories.length > 0 ? (
-            <ul className="mt-8 grid gap-4 sm:mt-10 md:grid-cols-3 md:gap-5">
-              {categories.map((c) => (
-                <li key={c.id}>
-                  <CategoryCard category={c} />
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <div className="mt-8">
-              <EmptyCatalogue />
-            </div>
-          )}
+          <ul className="mt-8 grid gap-4 sm:mt-10 md:grid-cols-3 md:gap-5">
+            {categories.map((c) => (
+              <li key={c.slug}>
+                <CategoryCard category={c} />
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 
@@ -102,8 +94,8 @@ export default async function HomePage() {
             {showcase.length >= 6 ? (
               <ul className="grid grid-cols-3 gap-3 sm:gap-4">
                 {showcase.map((p) => (
-                  <li key={p.id} className="overflow-hidden rounded-2xl shadow-card">
-                    <ProductImage image={p.image} className="aspect-square" sizes="(min-width: 1024px) 14vw, 30vw" />
+                  <li key={p.slug} className="overflow-hidden rounded-2xl shadow-card">
+                    <ProductImage src={p.image} alt={p.name} className="aspect-square" sizes="(min-width: 1024px) 14vw, 30vw" />
                   </li>
                 ))}
               </ul>

@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { Beaker, CircleDot, Columns3, FlaskConical, Funnel, Pipette, ShieldCheck, TestTube, type LucideIcon } from "lucide-react";
-import type { MediaVM } from "@/lib/catalog";
 import { cn } from "@/lib/cn";
 
 /** Icon for products that have no photo yet, chosen from the product name. */
@@ -18,13 +17,15 @@ export function iconFor(name: string): LucideIcon {
 
 /** Square product tile on the catalogue's grey gradient. Photos are already in that format (ADR-0002); products without one get a matching icon tile. */
 export function ProductImage({
-  image,
+  src,
+  alt,
   className,
   sizes = "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 40vw",
   fallbackIcon: Icon = FlaskConical,
   contain = false,
 }: {
-  image: MediaVM | null;
+  src: string | null;
+  alt: string;
   className?: string;
   sizes?: string;
   fallbackIcon?: LucideIcon;
@@ -32,13 +33,13 @@ export function ProductImage({
   contain?: boolean;
 }) {
   return (
-    <div className={cn("relative overflow-hidden", contain && image ? "bg-slate-50" : "bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", className)}>
-      {image ? (
+    <div className={cn("relative overflow-hidden", contain ? "bg-slate-50" : "bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", className)}>
+      {src ? (
         <div className={contain ? "absolute inset-y-4 left-1/2 aspect-square -translate-x-1/2 overflow-hidden rounded-xl shadow-card" : "absolute inset-0"}>
-          <Image src={image.url} alt={image.alt} fill sizes={sizes} className="object-cover transition-transform duration-300 group-hover:scale-105" />
+          <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-300 group-hover:scale-105" />
         </div>
       ) : (
-        <div className="absolute inset-0 grid place-items-center">
+        <div className={cn("absolute grid place-items-center bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", contain ? "inset-y-4 left-1/2 aspect-square -translate-x-1/2 rounded-xl shadow-card" : "inset-0")}>
           <Icon aria-hidden strokeWidth={1.25} className="size-1/3 text-white/90 drop-shadow-[0_2px_6px_rgb(15_27_45/0.35)]" />
         </div>
       )}

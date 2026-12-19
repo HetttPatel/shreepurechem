@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import type { CategoryVM } from "@/lib/catalog";
+import type { CatalogCategory } from "@/services/catalog";
 
 // A chromatogram as navigation: one peak per category, peak height = number of products in the range.
 const W = 1200;
@@ -18,7 +18,7 @@ const SHORT: Record<string, string> = {
   "columns-and-consumables": "Columns",
 };
 
-export function Chromatogram({ categories }: { categories: CategoryVM[] }) {
+export function Chromatogram({ categories }: { categories: CatalogCategory[] }) {
   const peaks = categories.slice(0, XS.length).map((c, i) => ({ c, x: XS[i], h: 36 + c.productCount * 9.5, s: 15 + (i % 3) * 3 }));
 
   // Sum of gaussians plus a deterministic ripple, so the baseline looks like a real detector trace.
@@ -50,7 +50,7 @@ export function Chromatogram({ categories }: { categories: CategoryVM[] }) {
           </svg>
           {peaks.map(({ c, x, h }) => (
             <Link
-              key={c.id}
+              key={c.slug}
               href={`/products/${c.slug}`}
               className="peak-label group absolute whitespace-nowrap rounded-md px-2 py-1 text-center text-[13px] font-semibold leading-tight text-ink hover:bg-white hover:text-brand-700 hover:shadow-card"
               style={{ left: `${(x / W) * 100}%`, top: `${((BASE - h - 8) / 300) * 100}%`, transform: "translate(-50%, -100%)" }}

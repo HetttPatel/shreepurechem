@@ -9,7 +9,7 @@ A business website. It is **not an online shop**: no cart, prices, payments or a
 - Tap the WhatsApp button (+91 98792 98727).
 
 ## Tech
-Next.js 16 + TypeScript + Tailwind CSS v4, deployed on Vercel. Enquiry email through Resend. No database.
+Next.js 16 + TypeScript + Tailwind CSS v4, deployed on Vercel (free account, owner decision). Enquiry email through Resend, configured by environment variables. No database.
 
 ## Design
 Variant A: brand colours from the logo, honeycomb hero, category grid, Who-we-are, featured safety can, how-to-order steps, CTA band, footer. Made more engaging in the visual gate. Responsive on mobile, tablet and desktop.
@@ -17,7 +17,7 @@ Variant A: brand colours from the logo, honeycomb hero, category grid, Who-we-ar
 ## Content
 - Company details: `src/config/company.ts`. Products: `src/data/` (from `product-inventory.md`).
 - Product images follow ADR-0002 (480x480 WebP, grey gradient, catalogue crops first).
-- **Launch checklist:** client confirms filter pore sizes 0.45 / 0.22 µm; enquiry email address confirmed.
+- **Launch checklist:** enquiry email settings (`RESEND_API_KEY`, `ENQUIRY_FROM`, `ENQUIRY_TO`). The pore-size note was skipped by the owner.
 
 ## Order of work
 Tickets are in `doc/issues/landing-site/issues/`: data → images → visual preview (user approves) → pages → enquiry email → WhatsApp/contact → verify → preview deploy (user approves) → production.

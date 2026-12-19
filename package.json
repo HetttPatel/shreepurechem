@@ -2,7 +2,7 @@
   "name": "shreepurechem-website",
   "version": "0.1.0",
   "private": true,
-  "description": "Shree Pure Chem — B2B website, product catalogue, enquiries and admin panel (Next.js + Payload CMS + PostgreSQL)",
+  "description": "Shree Pure Chem — static B2B website: landing page, product catalogue and enquiry form (Next.js)",
   "type": "module",
   "scripts": {
     "dev": "next dev",
@@ -10,26 +10,14 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "payload": "payload",
-    "db:migrate": "payload migrate",
-    "db:migrate:create": "payload migrate:create",
-    "db:migrate:status": "payload migrate:status",
-    "generate:types": "payload generate:types",
-    "generate:importmap": "payload generate:importmap",
-    "images": "node scripts/process-images.mjs",
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@payloadcms/db-postgres": "3.91.0",
-    "@payloadcms/next": "3.91.0",
-    "@payloadcms/ui": "3.91.0",
-    "graphql": "^16.8.1",
     "lucide-react": "^1.91.0",
     "next": "16.5.1",
-    "payload": "3.91.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "^0.35.6"
+    "server-only": "^0.0.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",

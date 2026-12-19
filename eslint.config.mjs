@@ -8,14 +8,10 @@ const config = [
     ignores: [
       '.next/**',
       'node_modules/**',
-      'media/**',
       'doc/**',
       'playwright-report/**',
       'test-results/**',
       'next-env.d.ts',
-      'src/payload-types.ts',
-      'src/migrations/**',
-      'src/app/(payload)/**',
     ],
   },
 ]

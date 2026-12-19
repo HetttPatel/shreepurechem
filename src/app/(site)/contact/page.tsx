@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/config/company";
-import { whatsappLink } from "@/lib/site";
+import { whatsappLink } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact us",
