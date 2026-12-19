@@ -9,7 +9,7 @@ Start here. Everything about the project lives in this one folder.
 | [architecture.md](architecture.md) | Code structure (MVC-style), target folder tree, reuse rules |
 | [hosting.md](hosting.md) | Vercel and Neon: what is possible, cost, and the commercial-use catch |
 | [bugs.md](bugs.md) | Review findings with severity and fixes |
-| [cleanup.md](cleanup.md) | The 147 untracked files: keep, change or remove |
+| [cleanup.md](cleanup.md) | What was removed and what was added in the restructure |
 | [GLOSSARY.md](GLOSSARY.md) | Project vocabulary (Product, Category, Enquiry) |
 | [adr/](adr/) | Decision records (why static, image standard) |
 | [issues/](issues/) | Spec and tickets (the local issue tracker) |

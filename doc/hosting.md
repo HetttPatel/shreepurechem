@@ -5,6 +5,7 @@ Checked 2026-12-19 against Vercel's and Neon's own pages.
 ## Verdict
 
 - **Neon is not needed.** The site has no database since ADR-0001. Add Neon (free, via the Vercel Marketplace) only if enquiry storage or an admin returns later.
+- **Owner decision (2026-12-19): use the free Vercel account.** The commercial-use wording below is recorded as an accepted risk.
 - **Vercel runs this site well.** All public pages are static, plus one small function for the enquiry email. The production build passes locally.
 - **The catch: Vercel Hobby (free) is for personal or non-commercial use only.** Vercel Terms of Service, Section 4: "You shall only use the Services under a Hobby plan for your personal or non-commercial use." A company website is commercial.
 
