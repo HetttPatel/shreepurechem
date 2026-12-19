@@ -1,0 +1,29 @@
+# Local PostgreSQL for development and tests (pattern adapted from the Greenzaa backend).
+#   docker compose up -d      start
+#   docker compose down       stop (keeps data)
+# Credentials come ONLY from .env (copy .env.example first); there are no inline default passwords.
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: spc-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-spc}
+    ports:
+      # Bound to localhost only. 5434 avoids clashing with other local Postgres instances.
+      - '127.0.0.1:${POSTGRES_PORT:-5434}:5432'
+    volumes:
+      - spc-pgdata:/var/lib/postgresql/data
+      # Runs once on an empty volume: creates the throwaway test database.
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  spc-pgdata:
+    name: spc-pgdata
