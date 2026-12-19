@@ -12,7 +12,7 @@ export function CategoryCard({ category }: { category: CatalogCategory }) {
       className="group flex h-full overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-card-hover md:flex-col"
       data-testid="category-card"
     >
-      <ProductImage src={category.image} alt={category.name} fallbackIcon={iconFor(category.name)} contain className="w-28 shrink-0 self-stretch md:aspect-[3/2] md:w-auto" sizes="(min-width: 768px) 33vw, 112px" />
+      <ProductImage src={category.image} alt={category.name} fallbackIcon={iconFor(category.name)} className="w-28 shrink-0 self-stretch md:aspect-square md:w-auto" sizes="(min-width: 768px) 33vw, 112px" />
       <div className="flex min-w-0 flex-1 flex-col p-4 md:p-5">
         <h3 className="font-semibold text-ink group-hover:text-brand-700 md:text-lg">{category.name}</h3>
         {category.summary && (

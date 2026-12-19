@@ -16,7 +16,7 @@ Variant A: brand colours from the logo, honeycomb hero, category grid, Who-we-ar
 
 ## Content
 - Company details: `src/config/company.ts`. Products: `src/data/` (from `product-inventory.md`).
-- Product images follow ADR-0002 (480x480 WebP, grey gradient, catalogue crops first).
+- Product images follow ADR-0002 (960x960 WebP, grey gradient, catalogue crops first).
 - **Launch checklist:** enquiry email settings (`RESEND_API_KEY`, `ENQUIRY_FROM`, `ENQUIRY_TO`). The pore-size note was skipped by the owner.
 
 ## Order of work

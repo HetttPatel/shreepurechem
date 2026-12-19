@@ -25,7 +25,7 @@ Copy `.env.example` to `.env`. Only the enquiry email needs settings in producti
 
 ## Change the products
 
-Edit `src/data/products.ts` and `src/data/categories.ts`, put the photo in `public/products/` (480x480 WebP), and redeploy.
+Edit `src/data/products.ts` and `src/data/categories.ts`, put the photo in `public/products/` (960x960 WebP), and redeploy.
 
 ## Documentation
 

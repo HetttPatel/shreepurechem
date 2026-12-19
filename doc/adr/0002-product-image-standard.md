@@ -2,7 +2,7 @@
 
 **Status:** accepted 2026-12-19
 
-Every Product image is a 480x480 px WebP on the catalogue's light-grey gradient background, with the product centred. (The catalogue photos are only about 220 px wide, so larger sizes would look blurry.)
+Every Product image is a 960x960 px WebP on the catalogue's light-grey gradient background, with the product centred. The catalogue photos are only about 115 px wide at source, so they are enlarged 4x with Real-ESRGAN and finished at 960 px. The AI adds plausible detail, so tiny printed text is not reliable.
 
 **Source order:**
 1. A crop from the client's catalogue. These are the client's own photos of the real products.

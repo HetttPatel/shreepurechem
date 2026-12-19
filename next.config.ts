@@ -6,8 +6,8 @@ const dirname = path.dirname(fileURLToPath(import.meta.url))
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // Product photos are already small WebP files, so skip the image optimiser (saves host quota).
-  images: { unoptimized: true },
+  // Product photos are 960 px masters; Next resizes them per device (a few hundred transformations in total, well inside the free quota).
+  images: { formats: ['image/webp'], localPatterns: [{ pathname: '/products/**' }, { pathname: '/images/**' }] },
   async headers() {
     return [
       {

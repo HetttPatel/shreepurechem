@@ -22,24 +22,19 @@ export function ProductImage({
   className,
   sizes = "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 40vw",
   fallbackIcon: Icon = FlaskConical,
-  contain = false,
 }: {
   src: string | null;
   alt: string;
   className?: string;
   sizes?: string;
   fallbackIcon?: LucideIcon;
-  /** Show the photo as a framed square on a plain header, so small source photos are never stretched across a wide card. */
-  contain?: boolean;
 }) {
   return (
-    <div className={cn("relative overflow-hidden", contain ? "bg-slate-50" : "bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", className)}>
+    <div className={cn("relative overflow-hidden bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", className)}>
       {src ? (
-        <div className={contain ? "absolute inset-y-4 left-1/2 aspect-square -translate-x-1/2 overflow-hidden rounded-xl shadow-card" : "absolute inset-0"}>
-          <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-300 group-hover:scale-105" />
-        </div>
+        <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-300 group-hover:scale-105" />
       ) : (
-        <div className={cn("absolute grid place-items-center bg-gradient-to-b from-[#9a9a9a] to-[#f4f4f4]", contain ? "inset-y-4 left-1/2 aspect-square -translate-x-1/2 rounded-xl shadow-card" : "inset-0")}>
+        <div className="absolute inset-0 grid place-items-center">
           <Icon aria-hidden strokeWidth={1.25} className="size-1/3 text-white/90 drop-shadow-[0_2px_6px_rgb(15_27_45/0.35)]" />
         </div>
       )}
