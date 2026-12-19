@@ -32,7 +32,8 @@ export function Chromatogram({ categories }: { categories: CatalogCategory[] }) 
 
   return (
     <figure className="mt-6 sm:mt-8">
-      <div className="-mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
+      <div className="relative">
+        <div className="-mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label="Product categories chart, scroll sideways to see all">
         <div className="relative min-w-[880px]" style={{ aspectRatio: `${W} / 300` }}>
           <svg viewBox={`0 0 ${W} 300`} className="absolute inset-0 size-full" role="img" aria-label="A chromatogram: each peak is one of our product categories, and taller peaks have more products.">
             <defs>
@@ -60,8 +61,13 @@ export function Chromatogram({ categories }: { categories: CatalogCategory[] }) 
             </Link>
           ))}
         </div>
+        </div>
+        <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#f4f7fa] to-transparent sm:hidden" />
       </div>
-      <figcaption className="mt-1 text-sm text-slate-500">Each peak is a product range. Taller means more products. Select one to browse it.</figcaption>
+      <figcaption className="mt-1 text-sm text-slate-500">
+        Each peak is a product range. Taller means more products. Select one to browse it.
+        <span className="sm:hidden"> Swipe sideways to see them all.</span>
+      </figcaption>
     </figure>
   );
 }
