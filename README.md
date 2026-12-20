@@ -29,4 +29,4 @@ Edit `src/data/products.ts` and `src/data/categories.ts`, put the photo in `publ
 
 ## Documentation
 
-Everything is in [`doc/`](doc/README.md): plan, approach, architecture, hosting, bug report, decisions and tickets.
+Everything is in [`doc/`](doc/README.md): plan, architecture, hosting, decisions and open tickets.

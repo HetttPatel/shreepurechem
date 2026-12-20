@@ -1,6 +1,6 @@
 # Product inventory & catalogue reconciliation
 
-_Generated from `src/data/products.ts` (the verified catalogue data that seeds the website's admin database) on 2026-12-14._
+_Generated from `src/data/products.ts` (the verified catalogue data behind the website) on 2026-12-14._
 _Source of truth: `doc/ANALYTICAL LAB CONSUMABLES CATALOGUE.pdf` (11 pages)._
 
 ## Summary
@@ -76,41 +76,41 @@ Spelling normalisations that do not change meaning (Silicon → Silicone, Alumni
 | 33 | PEEK Tubing I.D. 0.5 mm, O.D. 1/16" | Ferrules & Tubings | 4 | row 2, col 2 | PEEK TUBING I.D. 0.5 MM, O.D. 1/16 | crop of p4 tile | inch mark added to 1/16" (as printed on p6) |
 | 34 | End Plug Fitting | Ferrules & Tubings | 4 | row 2, col 3 | END PLUG FITTING | crop of p4 tile |  |
 | 35 | PEEK Tubing I.D. 0.25 mm, O.D. 1/16" | Ferrules & Tubings | 4 | row 3, col 1 | PEEK TUBING I.D. 0.25 MM, O.D. 1/16 | crop of p4 tile | inch mark added to 1/16" (as printed on p6) |
-| 36 | Nylon Syringe Filter 25 mm, 0.45 µm | Filters | 5 | row 1, col 1 | NYLON SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 37 | PTFE Syringe Filter 25 mm, 0.45 µm | Filters | 5 | row 1, col 2 | PTFE SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 38 | PVDF Syringe Filter 13 mm, 0.22 µm | Filters | 5 | row 1, col 3 | PVDF SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 39 | Nylon Syringe Filter 13 mm, 0.22 µm | Filters | 5 | row 2, col 1 | NYLON SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 40 | PTFE Syringe Filter 13 mm, 0.22 µm | Filters | 5 | row 2, col 2 | PTFE SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 41 | PVDF Syringe Filter 25 mm, 0.22 µm | Filters | 5 | row 2, col 3 | PVDF SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 42 | Nylon Syringe Filter 25 mm, 0.22 µm | Filters | 5 | row 3, col 1 | NYLON SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 43 | PTFE Syringe Filter 25 mm, 0.22 µm | Filters | 5 | row 3, col 2 | PTFE SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 44 | PVDF Syringe Filter 13 mm, 0.45 µm | Filters | 5 | row 3, col 3 | PVDF SYRINGE FILTER 13 MM .0.45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 45 | Nylon Syringe Filter 13 mm, 0.45 µm | Filters | 5 | row 4, col 1 | NYLON SYRINGE FILTER 13 MM .0.45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
-| 46 | PVDF Syringe Filter 25 mm, 0.45 µm | Filters | 5 | row 4, col 2 | PVDF SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 36 | Nylon Syringe Filter 25 mm, 0.45 µm | Syringe & Membrane Filters | 5 | row 1, col 1 | NYLON SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 37 | PTFE Syringe Filter 25 mm, 0.45 µm | Syringe & Membrane Filters | 5 | row 1, col 2 | PTFE SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 38 | PVDF Syringe Filter 13 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 1, col 3 | PVDF SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 39 | Nylon Syringe Filter 13 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 2, col 1 | NYLON SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 40 | PTFE Syringe Filter 13 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 2, col 2 | PTFE SYRINGE FILTER 13 MM .22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 41 | PVDF Syringe Filter 25 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 2, col 3 | PVDF SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 42 | Nylon Syringe Filter 25 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 3, col 1 | NYLON SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 43 | PTFE Syringe Filter 25 mm, 0.22 µm | Syringe & Membrane Filters | 5 | row 3, col 2 | PTFE SYRINGE FILTER 25 MM .0.22MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 44 | PVDF Syringe Filter 13 mm, 0.45 µm | Syringe & Membrane Filters | 5 | row 3, col 3 | PVDF SYRINGE FILTER 13 MM .0.45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 45 | Nylon Syringe Filter 13 mm, 0.45 µm | Syringe & Membrane Filters | 5 | row 4, col 1 | NYLON SYRINGE FILTER 13 MM .0.45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
+| 46 | PVDF Syringe Filter 25 mm, 0.45 µm | Syringe & Membrane Filters | 5 | row 4, col 2 | PVDF SYRINGE FILTER 25 MM .45MM PKG. 100 | crop of p5 tile | **Assumption:** pore size printed in "MM"; shown as **µm** — pending final confirmation |
 | 47 | SS Suction Filter, Shimadzu Type, 10 Micron | Suction Filters & Unions | 6 | photo 1 of 5 | SS Suction filter Shimadzu Type 10 Micron | p6 photo (caption trimmed) |  |
 | 48 | Titanium Suction Filter, Waters Type, 10 Micron | Suction Filters & Unions | 6 | photo 2 of 5 | Titanium suction filter, Waters type, 10 micron | p6 photo (caption trimmed) |  |
 | 49 | Agilent Type Suction Filters | Suction Filters & Unions | 6 | photo 3 of 5 | Agilent type suction filters | p6 photo (caption trimmed) |  |
 | 50 | SS HPLC Union 1/16" | Suction Filters & Unions | 6 | photo 4 of 5 | SS HPLC Union 1/16" | p6 photo (caption trimmed) |  |
 | 51 | PEEK HPLC Union 1/16" | Suction Filters & Unions | 6 | photo 5 of 5 | PEEK HPLC UNION 1/16" | p6 photo (caption trimmed) |  |
-| 52 | HPLC Solvent Waste Safety Can & Cap | HPLC Safety Can & Cap | 7–8 | pp. 7–8 brochure | HPLC SAFETY CAN and CAP (SPC) — brochure titled "Velox Solvent waste systems" | branded icon tile | generic name used (third-party brand not shown); 99% vapour claim kept — client holds evidence |
-| 53 | Mobile Phase Safety Cap | Mobile Phase Safety Cap | 9 | kit photo | MOBILE PHASE SAFETY CAP | branded icon tile | kit photo not used (shows VELOX / ZODIAC marks) — variant A |
-| 54 | Mobile Phase Bottles | Analytical Glassware | 10 | list item 1 of 17 | Mobile phase bottles (100 ml onwards) | branded icon tile | bottle photo not used (shows KIMAX marks) — variant A |
-| 55 | Volumetric Flasks | Analytical Glassware | 10 | list item 2 of 17 | Volumetric flasks (5 ml onwards) | branded icon tile |  |
-| 56 | Bulb and Graduated Pipettes | Analytical Glassware | 10 | list item 3 of 17 | Bulb and Graduated pipettes (1 ml onwards) | branded icon tile |  |
-| 57 | Reagent Bottles | Analytical Glassware | 10 | list item 4 of 17 | Reagent bottles (All size) | branded icon tile |  |
-| 58 | Specific Gravity Bottles | Analytical Glassware | 10 | list item 5 of 17 | Specific gravity bottles | branded icon tile |  |
-| 59 | Separation Funnels | Analytical Glassware | 10 | list item 6 of 17 | Separation funnels | branded icon tile |  |
-| 60 | Beakers | Analytical Glassware | 10 | list item 7 of 17 | Beakers | branded icon tile |  |
-| 61 | Mobile Phase Filtration Assembly | Analytical Glassware | 10 | list item 8 of 17 | Mobile phase filtration assembly | branded icon tile |  |
-| 62 | Burettes | Analytical Glassware | 10 | list item 9 of 17 | Burettes | branded icon tile |  |
+| 52 | HPLC Solvent Waste Safety Can & Cap | HPLC Solvent Waste Safety Can & Cap | 7–8 | pp. 7–8 brochure | HPLC SAFETY CAN and CAP (SPC) — brochure titled "Velox Solvent waste systems" | icon tile (no photo yet) | generic name used (third-party brand not shown); 99% vapour claim kept — client holds evidence |
+| 53 | Mobile Phase Safety Cap | Mobile Phase Safety Cap | 9 | kit photo | MOBILE PHASE SAFETY CAP | icon tile (no photo yet) | kit photo not used (shows VELOX / ZODIAC marks) — variant A |
+| 54 | Mobile Phase Bottles | Analytical Glassware | 10 | list item 1 of 17 | Mobile phase bottles (100 ml onwards) | icon tile (no photo yet) | bottle photo not used (shows KIMAX marks) — variant A |
+| 55 | Volumetric Flasks | Analytical Glassware | 10 | list item 2 of 17 | Volumetric flasks (5 ml onwards) | icon tile (no photo yet) |  |
+| 56 | Bulb and Graduated Pipettes | Analytical Glassware | 10 | list item 3 of 17 | Bulb and Graduated pipettes (1 ml onwards) | icon tile (no photo yet) |  |
+| 57 | Reagent Bottles | Analytical Glassware | 10 | list item 4 of 17 | Reagent bottles (All size) | icon tile (no photo yet) |  |
+| 58 | Specific Gravity Bottles | Analytical Glassware | 10 | list item 5 of 17 | Specific gravity bottles | icon tile (no photo yet) |  |
+| 59 | Separation Funnels | Analytical Glassware | 10 | list item 6 of 17 | Separation funnels | icon tile (no photo yet) |  |
+| 60 | Beakers | Analytical Glassware | 10 | list item 7 of 17 | Beakers | icon tile (no photo yet) |  |
+| 61 | Mobile Phase Filtration Assembly | Analytical Glassware | 10 | list item 8 of 17 | Mobile phase filtration assembly | icon tile (no photo yet) |  |
+| 62 | Burettes | Analytical Glassware | 10 | list item 9 of 17 | Burettes | icon tile (no photo yet) |  |
 | 63 | Conical Flasks | Analytical Glassware | 10 | list item 10 of 17 | Conical flasks | p10 photo |  |
 | 64 | Measuring Cylinders | Analytical Glassware | 10 | list item 11 of 17 | Measuring cylinders | p10 photo |  |
-| 65 | Test Tubes | Analytical Glassware | 10 | list item 12 of 17 | Test tubes | branded icon tile |  |
-| 66 | TLC Chambers | Analytical Glassware | 10 | list item 13 of 17 | TLC chambers | branded icon tile |  |
-| 67 | Round Bottom Flasks | Analytical Glassware | 10 | list item 14 of 17 | Round bottom flasks | branded icon tile |  |
-| 68 | Micro Pipettes | Analytical Glassware | 10 | list item 15 of 17 | Micro pipettes | branded icon tile |  |
-| 69 | Desiccators | Analytical Glassware | 10 | list item 16 of 17 | Desiccators | branded icon tile |  |
-| 70 | Glass Funnels | Analytical Glassware | 10 | list item 17 of 17 | Glass funnels | branded icon tile |  |
-| 71 | HPLC Columns | Columns & Consumables | 1 | cover text | "…HPLC/GC columns & consumables of various leading brands under one roof" | branded icon tile |  |
-| 72 | GC Columns | Columns & Consumables | 1 | cover text | "…HPLC/GC columns & consumables of various leading brands under one roof" | branded icon tile |  |
-| 73 | Membrane Filters | Filters | 1 | cover text | "…& disposable syringe/membrane filters and many more products" | branded icon tile | grouped with syringe filters (p5 title: "FILTERS") |
+| 65 | Test Tubes | Analytical Glassware | 10 | list item 12 of 17 | Test tubes | icon tile (no photo yet) |  |
+| 66 | TLC Chambers | Analytical Glassware | 10 | list item 13 of 17 | TLC chambers | icon tile (no photo yet) |  |
+| 67 | Round Bottom Flasks | Analytical Glassware | 10 | list item 14 of 17 | Round bottom flasks | icon tile (no photo yet) |  |
+| 68 | Micro Pipettes | Analytical Glassware | 10 | list item 15 of 17 | Micro pipettes | licensed photo (see src/data/image-credits.md) |  |
+| 69 | Desiccators | Analytical Glassware | 10 | list item 16 of 17 | Desiccators | icon tile (no photo yet) |  |
+| 70 | Glass Funnels | Analytical Glassware | 10 | list item 17 of 17 | Glass funnels | licensed photo (see src/data/image-credits.md) |  |
+| 71 | HPLC Columns | HPLC / GC Columns & Consumables | 1 | cover text | "…HPLC/GC columns & consumables of various leading brands under one roof" | icon tile (no photo yet) |  |
+| 72 | GC Columns | HPLC / GC Columns & Consumables | 1 | cover text | "…HPLC/GC columns & consumables of various leading brands under one roof" | icon tile (no photo yet) |  |
+| 73 | Membrane Filters | Syringe & Membrane Filters | 1 | cover text | "…& disposable syringe/membrane filters and many more products" | icon tile (no photo yet) | grouped with syringe filters (p5 title: "FILTERS") |

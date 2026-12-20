@@ -1,9 +1,11 @@
-# Landing site (static, ASAP)
+# Landing site
 
-Goal: an engaging single-brand business site that clearly shows who Shree Pure Chem is, what they make, and how to reach them.
+Goal: an engaging single-brand business site that shows who Shree Pure Chem is, what they make, and how to reach them.
 
-In scope: landing page, Products + 9 category pages (73 products, static data), Contact page, enquiry form that sends an email, WhatsApp button to +91 98792 98727 (919879298727).
-Out of scope (Later): client-editable admin, enquiry storage/dashboard, spam rate limiting, search/filters, multiple languages.
+**Built and live:** landing page, Products and 9 category pages (73 products, static data), Contact page, enquiry form that sends an email, WhatsApp button.
 
-Gates: visual preview approved by the user before the build, preview deploy reviewed before production. Never deploy to production without approval.
-Decisions: ADR-0001 (static, no admin), ADR-0002 (product image standard).
+**Out of scope:** client-editable admin, enquiry storage or dashboard, spam rate limiting, search and filters, other languages.
+
+**Rule:** never deploy to production without the owner's approval.
+
+**Decisions:** ADR-0001 (static, no admin), ADR-0002 (product image standard).
